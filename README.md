@@ -120,7 +120,7 @@ The README is organized as follows:
 - RLGC: [RLGC](https://github.com/RLGC-Project/RLGC), [Adaptive power system emergency control using deep reinforcement learning](https://ieeexplore.ieee.org/abstract/document/8787888/?casa_token=N1wqcnPRslEAAAAA:DTCT5V8fVXD84c3Oo5qE46JSiEPNZoUWStYyWpQnaYw4Tr7MjPnfdvbVPQcOcUj6swvNiQYobg)
 - PowerGym: [PowerGym: A reinforcement learning environment for Volt-VAR control in power distribution systems](https://proceedings.mlr.press/v168/fan22a.html)
 - OPF-Gym: [OPF-Gym](https://github.com/Digitalized-Energy-Systems/opfgym), [Learning the optimal power flow: Environment design matters](https://www.sciencedirect.com/science/article/pii/S2666546824000764)
-- CommonPower: [CommonPower](https://github.com/TUMcps/commonpower), [CommonPower: Supercharging machine learning for smart grids](https://ui.adsabs.harvard.edu/abs/2024arXiv240603231E/abstract)
+- CommonPower: [CommonPower](https://github.com/TUMcps/commonpower), [CommonPower: A framework for safe data-driven smart grid control](https://doi.org/10.1109/TSG.2025.3616402)
 
 ### 3 Power System Applications of Safe RL
 
@@ -134,7 +134,7 @@ The README is organized as follows:
 - [Safe off-policy deep reinforcement learning algorithm for Volt-VAR control in power distribution systems](https://ieeexplore.ieee.org/abstract/document/8944292/)
 - [Volt-VAR control in power distribution systems with deep reinforcement learning](https://ieeexplore.ieee.org/abstract/document/8909741/)
 - [Decentralized safe reinforcement learning for inverter-based voltage control](https://www.sciencedirect.com/science/article/pii/S037877962200685X)
-- [Stability constrained reinforcement learning for real-time voltage control](https://ieeexplore.ieee.org/abstract/document/9867476/)
+- [Stability constrained reinforcement learning for real-time voltage control](https://ieeexplore.ieee.org/abstract/document/9867476/) (ACC 2022); journal extension: [Stability constrained reinforcement learning for decentralized real-time voltage control](https://doi.org/10.1109/TCNS.2023.3338240) (IEEE TCNS 2024)
 - [Physics-shielded multi-agent deep reinforcement learning for safe active voltage control with photovoltaic/battery energy storage systems](https://ieeexplore.ieee.org/abstract/document/9983850/)
 - [Model-augmented safe reinforcement learning for Volt-VAR control in power distribution networks](https://www.sciencedirect.com/science/article/pii/S0306261922002148)
 - [Online multi-agent reinforcement learning for decentralized inverter-based Volt-VAR control](https://ieeexplore.ieee.org/abstract/document/9356806/)
@@ -149,6 +149,8 @@ The README is organized as follows:
 - [Human-in-the-loop reinforcement learning method for Volt/Var control in active distribution network with safe operation mechanism](https://ieeexplore.ieee.org/abstract/document/11045109)
 - [Safe multi-critic reinforcement learning framework for coordinated energy management and voltage regulation in active distribution networks](https://www.sciencedirect.com/science/article/pii/S2352467726000615)
 - [Foresight-enhanced adaptive safe hierarchical reinforcement learning for real-time voltage regulation in active distribution networks](https://doi.org/10.1109/TSG.2026.3740287)
+- [Decoupled Volt/Var control with safe reinforcement learning based on approximate Bayesian inference](https://doi.org/10.1109/TSTE.2024.3485060)
+- [Stability-constrained hierarchical reinforcement learning for Volt/Var control in distribution networks](https://doi.org/10.1109/TSTE.2026.3736612)
 
 ##### 3.1.2 Stability Control
 
@@ -159,6 +161,7 @@ The README is organized as follows:
 - [Deep reinforcement learning-based active network management and emergency load-shedding control for power systems](https://ieeexplore.ieee.org/abstract/document/10210687/)
 - [A safe policy learning-based method for decentralized and economic frequency control in isolated networked-microgrid systems](https://ieeexplore.ieee.org/abstract/document/9783051/)
 - [AdapSafe: Adaptive and safe-certified deep reinforcement learning-based frequency control for carbon-neutral power systems](https://ojs.aaai.org/index.php/AAAI/article/view/25660)
+- [AdapSafe2: Prior-free safe-certified reinforcement learning for multi-area frequency control](https://doi.org/10.1109/TPWRS.2024.3483994)
 - [Computationally efficient safe reinforcement learning for power systems](https://ieeexplore.ieee.org/abstract/document/9867652/)
 - [Coordinated frequency control through safe reinforcement learning](https://ieeexplore.ieee.org/abstract/document/9916894/)
 - [Coordinated wide-area damping control using deep neural networks and reinforcement learning](https://ieeexplore.ieee.org/abstract/document/9463673/)
@@ -175,6 +178,8 @@ The README is organized as follows:
 - [Guide policy-enabled safe reinforcement learning for coordinated frequency control in low-inertia grids with inverter interface resources](https://doi.org/10.1109/TII.2026.3704159)
 - [Physics-informed reinforcement learning for coordinated real-time frequency control of grid-forming energy storage in low-inertia microgrids](https://doi.org/10.1109/TSTE.2026.3725711)
 - [Deep reinforcement learning-based emergency load shedding for power system frequency security with knowledge-guided decision refinement and experience augmentation](https://doi.org/10.1016/j.apenergy.2026.129213)
+- [Communication-aware wide-area damping control using risk-constrained reinforcement learning](https://doi.org/10.1109/TSG.2025.3627099)
+- [Physics-shielded deep reinforcement learning for adaptive emergency frequency control](https://doi.org/10.1109/TPWRS.2026.3706436)
 
 #### 3.2 Real-Time Operation
 
@@ -228,6 +233,16 @@ The README is organized as follows:
 - [Domain knowledge embedded constrained reinforcement learning for scheduling of renewable energy power system](https://doi.org/10.1016/j.apenergy.2026.127621)
 - [Joint Planning–Operation of Hybrid-Energy Data Centers via Federated Constrained Reinforcement Learning](https://doi.org/10.1109/TSG.2026.3738792)
 - [Residual multi-agent deep reinforcement learning for microgrid energy management with constraint handling](https://doi.org/10.1016/j.enbuild.2026.118538)
+- [On the feasibility guarantees of deep reinforcement learning solutions for distribution system operation](https://doi.org/10.1109/TSG.2022.3233709)
+- [Towards risk-aware real-time security constrained economic dispatch: A tailored deep reinforcement learning approach](https://doi.org/10.1109/TPWRS.2023.3288039)
+- [Hierarchical coordination of networked-microgrids toward decentralized operation: A safe deep reinforcement learning method](https://doi.org/10.1109/TSTE.2024.3390808)
+- [Reinforcement learning for an enhanced energy flexibility controller incorporating predictive safety filter and adaptive policy updates](https://doi.org/10.1016/j.apenergy.2024.123507)
+- [Privacy-preserving multi-level co-regulation of VPPs via hierarchical safe deep reinforcement learning](https://doi.org/10.1016/j.apenergy.2024.123654)
+- [Model-based safe reinforcement learning for active distribution network scheduling](https://doi.org/10.1109/TSG.2025.3547843)
+- [Rethinking safe policy learning for complex constraints satisfaction: A glimpse in real-time security constrained economic dispatch integrating energy storage units](https://doi.org/10.1109/TPWRS.2024.3419894)
+- [Robust preventive and corrective security-constrained OPF for worst contingencies with the adoption of VPP: A safe reinforcement learning approach](https://doi.org/10.1016/j.apenergy.2024.124970)
+- [Energy management of multi-energy communities: A hierarchical MIQP-constrained deep reinforcement learning approach](https://doi.org/10.1109/TSTE.2025.3550563)
+- [Power smoothing control for wind-storage integrated systems with hierarchical safe reinforcement learning and curriculum learning](https://doi.org/10.1109/TSG.2025.3593340)
 
 ##### 3.2.2 System Restoration
 
@@ -237,6 +252,8 @@ The README is organized as follows:
 - [Safe deep reinforcement learning for resilient self-proactive distribution grids against wildfires](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11142361)
 - [Safe deep reinforcement learning for robust frequency and voltage-constrained networked microgrid restoration](https://ieeexplore.ieee.org/abstract/document/11219293)
 - [Toward resilient distribution system via microgrid formation: A safe hierarchical hybrid reinforcement learning approach](https://doi.org/10.1016/j.apenergy.2026.128001)
+- [A multi-agent reinforcement learning method for distribution system restoration considering dynamic network reconfiguration](https://doi.org/10.1016/j.apenergy.2024.123625)
+- [Digital twin integrated safe deep reinforcement learning for resilience enhancement of unbalanced distribution grids](https://doi.org/10.1109/TPWRS.2026.3684449)
 
 #### 3.3 Operational Planning
 
@@ -245,6 +262,8 @@ The README is organized as follows:
 - [Deep reinforcement learning based unit commitment scheduling under load and wind power uncertainty](https://ieeexplore.ieee.org/abstract/document/9968131)
 - [Risk-based reserve scheduling for active distribution networks based on an improved proximal policy optimization algorithm](https://ieeexplore.ieee.org/abstract/document/9992237/)
 - [Soft actor-critic combined with logic-based Benders decomposition algorithm for monthly security constrained unit commitment under wind power uncertainty](https://ieeexplore.ieee.org/abstract/document/11021394)
+- [Applying reinforcement learning and tree search to the unit commitment problem](https://doi.org/10.1016/j.apenergy.2021.117519)
+- [Deep reinforcement learning-assisted convex programming for AC unit commitment and its variants](https://doi.org/10.1109/TPWRS.2023.3340674)
 
 ##### 3.3.2 Electricity Market
 
@@ -274,6 +293,8 @@ The README is organized as follows:
 - [Hybrid safe deep reinforcement learning based electric vehicle fleet charging management considering thermal loading and aging of power transformer](https://ieeexplore.ieee.org/abstract/document/11511450)
 - [Hybrid Safe Deep Reinforcement Learning for Vehicle-to-Grid Operation with Distributed Energy Resources Considering Transformer Thermal Loading](https://doi.org/10.1016/j.energy.2026.143146)
 - [A hypergraph-based constrained reinforcement learning method for electric vehicle charging navigation in coupled power-transportation networks](https://doi.org/10.1016/j.apenergy.2026.129055)
+- [EV charging command fast allocation approach based on deep reinforcement learning with safety modules](https://doi.org/10.1109/TSG.2023.3281782)
+- [Electric vehicles management in distribution network: A data-efficient bi-level safe deep reinforcement learning method](https://doi.org/10.1109/TPWRS.2024.3394398)
 
 ##### 3.4.2 Building Energy Management
 
@@ -298,6 +319,10 @@ The README is organized as follows:
 - [Handling hard constraints in reinforcement learning for mixed-mode ventilation: Action masking versus safety correction](https://doi.org/10.1016/j.enbuild.2026.118489)
 - [Safety-aware multi-agent deep reinforcement learning for a shared-loop hybrid air-liquid cooling system in data centers](https://doi.org/10.1016/j.enbuild.2026.118474)
 - [A two-layer safe deep reinforcement learning framework for coordinated control of radiative cooling envelopes and HVAC systems](https://doi.org/10.1016/j.apenergy.2026.129091)
+- [Residential demand response of thermostatically controlled loads using batch reinforcement learning](https://doi.org/10.1109/TSG.2016.2517211)
+- [Reinforcement learning applied to an electric water heater: From theory to practice](https://doi.org/10.1109/TSG.2016.2640184)
+- [Trajectory tracking with an aggregation of domestic hot water heaters: Combining model-based and model-free control in a commercial deployment](https://doi.org/10.1109/TSG.2018.2890275)
+- [Interior-point policy optimization based multi-agent deep reinforcement learning method for secure home energy management under various uncertainties](https://doi.org/10.1016/j.apenergy.2024.124155)
 
 ### 4 Real-World Deployment Cases
 
