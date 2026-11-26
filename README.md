@@ -174,6 +174,7 @@ The README is organized as follows:
 - [Physics-augmented safe reinforcement learning for overload mitigation in distribution networks under weather-sensitive thermal constraints](https://doi.org/10.1016/j.apenergy.2026.127752)
 - [Guide policy-enabled safe reinforcement learning for coordinated frequency control in low-inertia grids with inverter interface resources](https://doi.org/10.1109/TII.2026.3704159)
 - [Physics-informed reinforcement learning for coordinated real-time frequency control of grid-forming energy storage in low-inertia microgrids](https://doi.org/10.1109/TSTE.2026.3725711)
+- [Deep reinforcement learning-based emergency load shedding for power system frequency security with knowledge-guided decision refinement and experience augmentation](https://doi.org/10.1016/j.apenergy.2026.129213)
 
 #### 3.2 Real-Time Operation
 
@@ -225,6 +226,8 @@ The README is organized as follows:
 - [Physics-informed graph-based safe RL with constraint-specific critics for community battery coordination in distribution network](https://doi.org/10.1109/TSG.2026.3736659)
 - [An online safety-aware deep reinforcement learning-based method for flexible support of distributed energy resources in distribution networks](https://doi.org/10.1016/j.apenergy.2026.128577)
 - [Domain knowledge embedded constrained reinforcement learning for scheduling of renewable energy power system](https://doi.org/10.1016/j.apenergy.2026.127621)
+- [Joint Planning–Operation of Hybrid-Energy Data Centers via Federated Constrained Reinforcement Learning](https://doi.org/10.1109/TSG.2026.3738792)
+- [Residual multi-agent deep reinforcement learning for microgrid energy management with constraint handling](https://doi.org/10.1016/j.enbuild.2026.118538)
 
 ##### 3.2.2 System Restoration
 
@@ -269,6 +272,8 @@ The README is organized as follows:
 - [Safe-AutoSAC: AutoML-enhanced safe deep reinforcement learning for integrated energy system scheduling with multi-channel informer forecasting and electric vehicle demand response](https://www.sciencedirect.com/science/article/abs/pii/S0306261925011985)
 - [Model-free safe deep reinforcement learning for grid-to-vehicle management considering grid constraints and transformer thermal stress](https://www.sciencedirect.com/science/article/pii/S0952197625025606)
 - [Hybrid safe deep reinforcement learning based electric vehicle fleet charging management considering thermal loading and aging of power transformer](https://ieeexplore.ieee.org/abstract/document/11511450)
+- [Hybrid Safe Deep Reinforcement Learning for Vehicle-to-Grid Operation with Distributed Energy Resources Considering Transformer Thermal Loading](https://doi.org/10.1016/j.energy.2026.143146)
+- [A hypergraph-based constrained reinforcement learning method for electric vehicle charging navigation in coupled power-transportation networks](https://doi.org/10.1016/j.apenergy.2026.129055)
 
 ##### 3.4.2 Building Energy Management
 
@@ -290,6 +295,9 @@ The README is organized as follows:
 - [A novel safe multi-agent deep reinforcement learning-based method for smart building energy management](https://doi.org/10.1016/j.enbuild.2025.116256)
 - [Safe mean-field reinforcement learning for cooperative control of large-scale multi-zone HVAC systems](https://doi.org/10.1016/j.enbuild.2026.118353)
 - [Online hierarchical MPC–RL control for building heating without historical operating data](https://doi.org/10.1016/j.energy.2026.141769)
+- [Handling hard constraints in reinforcement learning for mixed-mode ventilation: Action masking versus safety correction](https://doi.org/10.1016/j.enbuild.2026.118489)
+- [Safety-aware multi-agent deep reinforcement learning for a shared-loop hybrid air-liquid cooling system in data centers](https://doi.org/10.1016/j.enbuild.2026.118474)
+- [A two-layer safe deep reinforcement learning framework for coordinated control of radiative cooling envelopes and HVAC systems](https://doi.org/10.1016/j.apenergy.2026.129091)
 
 ### 4 Real-World Deployment Cases
 
