@@ -84,6 +84,7 @@ The README is organized as follows:
 - [Safe Multi-Agent Robosuite](https://github.com/chauncygu/Safe-Multi-Agent-Robosuite)
 - [Safe-Policy-Optimization(SafePO)](https://github.com/PKU-Alignment/Safe-Policy-Optimization)
 - [OmniSafe](https://github.com/PKU-Alignment/omnisafe)
+- [AssetOpsBench (AOB)](https://github.com/IBM/AssetOpsBench): A benchmark for tool-using AI agents in industrial asset monitoring and maintenance. [KDD 2026 paper](https://doi.org/10.1145/3770855.3817562) · [arXiv](https://arxiv.org/abs/2506.03828)
 
 #### 2.2 Power System Benchmark Software
 
